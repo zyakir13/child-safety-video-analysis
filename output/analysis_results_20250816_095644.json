@@ -1,0 +1,176 @@
+{
+  "analysis_metadata": {
+    "timestamp": "2025-08-16T09:56:07.847523",
+    "video_path": "Aragon_m_from_202508151925_tw0q6.mp4",
+    "total_sequences_analyzed": 6,
+    "violence_incidents_found": 2
+  },
+  "incidents": [
+    {
+      "time_range": {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "start_formatted": "0:00",
+        "end_formatted": "0:02"
+      },
+      "inappropriate_behavior_detected": false,
+      "confidence_percentage": 95,
+      "description": "Across all 8 frames, an adult stands near the center of a classroom while a door behind them gradually opens. The red rectangles indicate motion at the door's window and as the door opens. By frame 8, another person is partially visible entering through the door. There are no visible signs of physical aggression, inappropriate contact, or concerning behavior toward children or adults throughout the sequence.",
+      "scene_context": "One adult stands in the center of a classroom near a closed door. The environment includes a low table, classroom shelving, and posted instructional materials. Motion is detected primarily at the door area as it opens, with a second person partially visible entering in the final frame. No children or additional interactions are visible in these frames.",
+      "frames_of_concern": [],
+      "composite_image_path": "output\\composite_0.00s_to_2.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": false,
+        "confidence": 95,
+        "description": "Across all 8 frames, an adult stands near the center of a classroom while a door behind them gradually opens. The red rectangles indicate motion at the door's window and as the door opens. By frame 8, another person is partially visible entering through the door. There are no visible signs of physical aggression, inappropriate contact, or concerning behavior toward children or adults throughout the sequence.",
+        "scene_context": "One adult stands in the center of a classroom near a closed door. The environment includes a low table, classroom shelving, and posted instructional materials. Motion is detected primarily at the door area as it opens, with a second person partially visible entering in the final frame. No children or additional interactions are visible in these frames.",
+        "frames_of_concern": [],
+        "raw_response": "{\n  \"inappropriate_behavior_detected\": false,\n  \"confidence\": 95,\n  \"description\": \"Across all 8 frames, an adult stands near the center of a classroom while a door behind them gradually opens. The red rectangles indicate motion at the door's window and as the door opens. By frame 8, another person is partially visible entering through the door. There are no visible signs of physical aggression, inappropriate contact, or concerning behavior toward children or adults throughout the sequence.\",\n  \"scene_context\": \"One adult stands in the center of a classroom near a closed door. The environment includes a low table, classroom shelving, and posted instructional materials. Motion is detected primarily at the door area as it opens, with a second person partially visible entering in the final frame. No children or additional interactions are visible in these frames.\",\n  \"frames_of_concern\": []\n}"
+      }
+    },
+    {
+      "time_range": {
+        "start_seconds": 2.0,
+        "end_seconds": 3.0,
+        "start_formatted": "0:02",
+        "end_formatted": "0:03"
+      },
+      "inappropriate_behavior_detected": false,
+      "confidence_percentage": 98,
+      "description": "Across frames 1-8, two individuals (one adult, one older child or young adult) are present near the classroom door. The adult enters and moves forward; there is no evidence of physical aggression, contact, or distressing interactions between them. All movement appears to be walking or gestural, not aggressive or inappropriate.",
+      "scene_context": "There are two people: one adult (dressed in dark clothing and holding an object) and a youth (standing near the door). They are positioned at the classroom entrance, with the adult moving in and the youth facing toward the door. The setting includes a low table, classroom shelves, and educational posters. No other people, especially no small children, are visible, and no physical contact or alarming gestures occur.",
+      "frames_of_concern": [],
+      "composite_image_path": "output\\composite_SPLIT_2.00s_to_3.00s_from_2.00s-4.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": false,
+        "confidence": 98,
+        "description": "Across frames 1-8, two individuals (one adult, one older child or young adult) are present near the classroom door. The adult enters and moves forward; there is no evidence of physical aggression, contact, or distressing interactions between them. All movement appears to be walking or gestural, not aggressive or inappropriate.",
+        "scene_context": "There are two people: one adult (dressed in dark clothing and holding an object) and a youth (standing near the door). They are positioned at the classroom entrance, with the adult moving in and the youth facing toward the door. The setting includes a low table, classroom shelves, and educational posters. No other people, especially no small children, are visible, and no physical contact or alarming gestures occur.",
+        "frames_of_concern": [],
+        "raw_response": "```json\n{\n  \"inappropriate_behavior_detected\": false,\n  \"confidence\": 98,\n  \"description\": \"Across frames 1-8, two individuals (one adult, one older child or young adult) are present near the classroom door. The adult enters and moves forward; there is no evidence of physical aggression, contact, or distressing interactions between them. All movement appears to be walking or gestural, not aggressive or inappropriate.\",\n  \"scene_context\": \"There are two people: one adult (dressed in dark clothing and holding an object) and a youth (standing near the door). They are positioned at the classroom entrance, with the adult moving in and the youth facing toward the door. The setting includes a low table, classroom shelves, and educational posters. No other people, especially no small children, are visible, and no physical contact or alarming gestures occur.\",\n  \"frames_of_concern\": []\n}\n```"
+      }
+    },
+    {
+      "time_range": {
+        "start_seconds": 3.0,
+        "end_seconds": 4.0,
+        "start_formatted": "0:03",
+        "end_formatted": "0:04"
+      },
+      "inappropriate_behavior_detected": false,
+      "confidence_percentage": 98,
+      "description": "Across all 8 frames, there are no visible signs of aggression, inappropriate touching, distress, or compromising situations. Both individuals maintain a standing posture with no physical contact or alarming gestures. Their positioning and interactions remain consistent as the adult holds an object and the youth stands facing them near the classroom door.",
+      "scene_context": "There is one adult and one youth present in the classroom near the entrance. The adult, dressed in dark clothing and holding a book or folder, stands facing the youth, who is near the door. The setting features a low table, shelving, and educational posters. Motion is mostly limited to slight movements of the adult's arm and shifting postures; no other children or concerning objects are present.",
+      "frames_of_concern": [],
+      "composite_image_path": "output\\composite_SPLIT_3.00s_to_4.00s_from_2.00s-4.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": false,
+        "confidence": 98,
+        "description": "Across all 8 frames, there are no visible signs of aggression, inappropriate touching, distress, or compromising situations. Both individuals maintain a standing posture with no physical contact or alarming gestures. Their positioning and interactions remain consistent as the adult holds an object and the youth stands facing them near the classroom door.",
+        "scene_context": "There is one adult and one youth present in the classroom near the entrance. The adult, dressed in dark clothing and holding a book or folder, stands facing the youth, who is near the door. The setting features a low table, shelving, and educational posters. Motion is mostly limited to slight movements of the adult's arm and shifting postures; no other children or concerning objects are present.",
+        "frames_of_concern": [],
+        "raw_response": "```json\n{\n  \"inappropriate_behavior_detected\": false,\n  \"confidence\": 98,\n  \"description\": \"Across all 8 frames, there are no visible signs of aggression, inappropriate touching, distress, or compromising situations. Both individuals maintain a standing posture with no physical contact or alarming gestures. Their positioning and interactions remain consistent as the adult holds an object and the youth stands facing them near the classroom door.\",\n  \"scene_context\": \"There is one adult and one youth present in the classroom near the entrance. The adult, dressed in dark clothing and holding a book or folder, stands facing the youth, who is near the door. The setting features a low table, shelving, and educational posters. Motion is mostly limited to slight movements of the adult's arm and shifting postures; no other children or concerning objects are present.\",\n  \"frames_of_concern\": []\n}\n```"
+      }
+    },
+    {
+      "time_range": {
+        "start_seconds": 4.0,
+        "end_seconds": 5.0,
+        "start_formatted": "0:04",
+        "end_formatted": "0:05"
+      },
+      "inappropriate_behavior_detected": false,
+      "confidence_percentage": 95,
+      "description": "Across all frames (#1-#8), an adult and a youth stand facing each other near a classroom door. The adult holds a book or folder and makes slight arm movements, highlighted by a red bounding rectangle in frames #1 and #2. There is no visible aggression, inappropriate contact, distress, or questionable physical or verbal interaction across the sequence.",
+      "scene_context": "One adult and one youth are present in the classroom, both standing near a low table and shelves with educational materials. The adult, dressed in dark clothing and holding a book or folder, faces the youth, who stands by the classroom door. Arm movements occur but remain within the context of normal gesturing. The classroom background includes standard instructional posters and furniture.",
+      "frames_of_concern": [],
+      "composite_image_path": "output\\composite_SPLIT_4.00s_to_5.00s_from_4.00s-6.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": false,
+        "confidence": 95,
+        "description": "Across all frames (#1-#8), an adult and a youth stand facing each other near a classroom door. The adult holds a book or folder and makes slight arm movements, highlighted by a red bounding rectangle in frames #1 and #2. There is no visible aggression, inappropriate contact, distress, or questionable physical or verbal interaction across the sequence.",
+        "scene_context": "One adult and one youth are present in the classroom, both standing near a low table and shelves with educational materials. The adult, dressed in dark clothing and holding a book or folder, faces the youth, who stands by the classroom door. Arm movements occur but remain within the context of normal gesturing. The classroom background includes standard instructional posters and furniture.",
+        "frames_of_concern": [],
+        "raw_response": "{\n  \"inappropriate_behavior_detected\": false,\n  \"confidence\": 95,\n  \"description\": \"Across all frames (#1-#8), an adult and a youth stand facing each other near a classroom door. The adult holds a book or folder and makes slight arm movements, highlighted by a red bounding rectangle in frames #1 and #2. There is no visible aggression, inappropriate contact, distress, or questionable physical or verbal interaction across the sequence.\",\n  \"scene_context\": \"One adult and one youth are present in the classroom, both standing near a low table and shelves with educational materials. The adult, dressed in dark clothing and holding a book or folder, faces the youth, who stands by the classroom door. Arm movements occur but remain within the context of normal gesturing. The classroom background includes standard instructional posters and furniture.\",\n  \"frames_of_concern\": []\n}"
+      }
+    },
+    {
+      "time_range": {
+        "start_seconds": 5.0,
+        "end_seconds": 6.0,
+        "start_formatted": "0:05",
+        "end_formatted": "0:06"
+      },
+      "inappropriate_behavior_detected": true,
+      "confidence_percentage": 98,
+      "description": "In frames 3 through 8, the adult in dark clothing is seen raising an arm and making forceful contact with the head/face of the youth standing in front of them. The youth reacts with visible distress, recoiling and eventually being pushed or struck downward. This sequence of actions strongly indicates physical aggression by the adult toward the youth.",
+      "scene_context": "The scene takes place inside a classroom with typical educational posters, shelves, and a low table. One adult, wearing dark clothing and holding a book or folder, is interacting with one youth near the entrance. In frames 3-8, the adult appears to use their arm in a physical gesture that results in the youth recoiling and being pushed downwards. No additional children or other adults are present. Motion is concentrated between the adult and youth.",
+      "frames_of_concern": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "composite_image_path": "output\\composite_SPLIT_5.00s_to_6.00s_from_4.00s-6.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": true,
+        "confidence": 98,
+        "description": "In frames 3 through 8, the adult in dark clothing is seen raising an arm and making forceful contact with the head/face of the youth standing in front of them. The youth reacts with visible distress, recoiling and eventually being pushed or struck downward. This sequence of actions strongly indicates physical aggression by the adult toward the youth.",
+        "scene_context": "The scene takes place inside a classroom with typical educational posters, shelves, and a low table. One adult, wearing dark clothing and holding a book or folder, is interacting with one youth near the entrance. In frames 3-8, the adult appears to use their arm in a physical gesture that results in the youth recoiling and being pushed downwards. No additional children or other adults are present. Motion is concentrated between the adult and youth.",
+        "frames_of_concern": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "raw_response": "```json\n{\n  \"inappropriate_behavior_detected\": true,\n  \"confidence\": 98,\n  \"description\": \"In frames 3 through 8, the adult in dark clothing is seen raising an arm and making forceful contact with the head/face of the youth standing in front of them. The youth reacts with visible distress, recoiling and eventually being pushed or struck downward. This sequence of actions strongly indicates physical aggression by the adult toward the youth.\",\n  \"scene_context\": \"The scene takes place inside a classroom with typical educational posters, shelves, and a low table. One adult, wearing dark clothing and holding a book or folder, is interacting with one youth near the entrance. In frames 3-8, the adult appears to use their arm in a physical gesture that results in the youth recoiling and being pushed downwards. No additional children or other adults are present. Motion is concentrated between the adult and youth.\",\n  \"frames_of_concern\": [3, 4, 5, 6, 7, 8]\n}\n```"
+      }
+    },
+    {
+      "time_range": {
+        "start_seconds": 6.0,
+        "end_seconds": 8.0,
+        "start_formatted": "0:06",
+        "end_formatted": "0:08"
+      },
+      "inappropriate_behavior_detected": true,
+      "confidence_percentage": 85,
+      "description": "In frames 1 and 2 (6.00s-6.25s), an adult is standing over a youth who appears to be on the ground, possibly as a result of a prior incident. The adult's posture and the positioning of the youth may suggest recent physical interaction (context supported by the previous sequence). The scene then goes dark (frames 3-5), and in frames 6-8 (7.25s-7.75s), the youth is standing alone, looking distressed or subdued. This sequence continues a pattern from the prior window involving potential physical aggression or inappropriate handling of the youth by the adult.",
+      "scene_context": "One adult and one youth are present in a classroom with educational posters, shelving units, a low table, and various educational materials. In frames 1-2, the adult stands near the shelving, while the youth is on the ground. In frames 6-8, only the youth is visible, standing near the shelving and table. The adult is no longer visible in the final frames.",
+      "frames_of_concern": [
+        1,
+        2
+      ],
+      "composite_image_path": "output\\composite_6.00s_to_8.00s_ENHANCED.jpg",
+      "frames_analyzed": 16,
+      "full_api_response": {
+        "inappropriate_behavior_detected": true,
+        "confidence": 85,
+        "description": "In frames 1 and 2 (6.00s-6.25s), an adult is standing over a youth who appears to be on the ground, possibly as a result of a prior incident. The adult's posture and the positioning of the youth may suggest recent physical interaction (context supported by the previous sequence). The scene then goes dark (frames 3-5), and in frames 6-8 (7.25s-7.75s), the youth is standing alone, looking distressed or subdued. This sequence continues a pattern from the prior window involving potential physical aggression or inappropriate handling of the youth by the adult.",
+        "scene_context": "One adult and one youth are present in a classroom with educational posters, shelving units, a low table, and various educational materials. In frames 1-2, the adult stands near the shelving, while the youth is on the ground. In frames 6-8, only the youth is visible, standing near the shelving and table. The adult is no longer visible in the final frames.",
+        "frames_of_concern": [
+          1,
+          2
+        ],
+        "raw_response": "```json\n{\n  \"inappropriate_behavior_detected\": true,\n  \"confidence\": 85,\n  \"description\": \"In frames 1 and 2 (6.00s-6.25s), an adult is standing over a youth who appears to be on the ground, possibly as a result of a prior incident. The adult's posture and the positioning of the youth may suggest recent physical interaction (context supported by the previous sequence). The scene then goes dark (frames 3-5), and in frames 6-8 (7.25s-7.75s), the youth is standing alone, looking distressed or subdued. This sequence continues a pattern from the prior window involving potential physical aggression or inappropriate handling of the youth by the adult.\",\n  \"scene_context\": \"One adult and one youth are present in a classroom with educational posters, shelving units, a low table, and various educational materials. In frames 1-2, the adult stands near the shelving, while the youth is on the ground. In frames 6-8, only the youth is visible, standing near the shelving and table. The adult is no longer visible in the final frames.\",\n  \"frames_of_concern\": [1, 2]\n}\n```"
+      }
+    }
+  ],
+  "summary": {
+    "violence_detected": true,
+    "highest_confidence": 98,
+    "time_ranges_with_violence": [
+      "0:05-0:06",
+      "0:06-0:08"
+    ]
+  }
+}

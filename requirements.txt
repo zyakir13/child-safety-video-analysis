@@ -1,0 +1,14 @@
+# Video Violence Detection System Dependencies
+
+# Core Video Processing
+opencv-python==4.8.1.78         # Video processing and computer vision
+pillow==10.0.1                   # Image manipulation and composition
+
+# AI/API Integration  
+openai==1.54.3                   # ChatGPT API client with vision support
+
+# HTTP Requests (used by OpenAI client)
+requests==2.31.0                 # HTTP library
+
+# Note: Python 3.8+ required
+# Install with: pip install -r requirements.txt
